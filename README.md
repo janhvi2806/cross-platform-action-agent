@@ -52,3 +52,4 @@ python agent.py --provider outlook "send an email to janhvi@gmail.com saying 'He
 - Add more providers by creating modules with specific browser automation logic.
 - Improve the natural language parser to handle more complex instructions.
 - Integrate real authentication flows for fully automated login.
+- While the agent demonstrates browser-based automation for composing and filling Gmail’s UI elements, direct automated login is blocked by Google for security. For a real deployment, OAuth/API approaches and secure session management would be used.
